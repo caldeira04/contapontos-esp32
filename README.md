@@ -8,11 +8,11 @@ Neste MVP, projetado para rodar em uma protoboard ou num único ESP32, dois bot�
 
 Demonstração do programa funcionando em ambiente virtual (Wokwi), com o Wi-Fi disponibilizado e pontos sendo contados.
 
-[Imagem 1](./pic1.jpg)
+![Imagem 1](./pic1.jpg)
 
 Prototipação da placa.
 
-[Imagem 2](./pic2.jpg)
+![Imagem 2](./pic2.jpg)
 
 ## Créditos
 
